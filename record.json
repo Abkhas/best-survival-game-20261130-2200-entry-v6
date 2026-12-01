@@ -1,0 +1,254 @@
+{
+  "game": "GREYMAW",
+  "seed": 7,
+  "days": 7,
+  "steps": 1680,
+  "events": 57,
+  "save": {
+    "day": 7,
+    "vitals": {
+      "health": 87,
+      "hunger": 78,
+      "warmth": 76
+    },
+    "dawnVitals": {
+      "health": 82,
+      "hunger": 64,
+      "warmth": 71
+    },
+    "pack": {
+      "wood": 24,
+      "stone": 17,
+      "berries": 12,
+      "herbs": 9,
+      "fish": 6,
+      "meat": 4,
+      "hide": 5,
+      "bone": 3,
+      "resin": 2,
+      "charcoal": 4
+    },
+    "totals": {
+      "wood": 118,
+      "stone": 74,
+      "berries": 63,
+      "herbs": 31,
+      "fish": 24,
+      "meat": 18,
+      "crafted": 14,
+      "wolvesRepelled": 12,
+      "nightsSurvived": 6,
+      "beacon": 3,
+      "beaconMax": 5,
+      "steps": 1680,
+      "trapsSprung": 4,
+      "bossHits": 3,
+      "events": 57
+    },
+    "dawnTotals": {
+      "wood": 118,
+      "stone": 74,
+      "berries": 63,
+      "herbs": 31,
+      "fish": 24,
+      "meat": 18,
+      "crafted": 14,
+      "wolvesRepelled": 12,
+      "nightsSurvived": 7,
+      "beacon": 3,
+      "beaconMax": 5,
+      "steps": 1680,
+      "trapsSprung": 4,
+      "bossHits": 3,
+      "events": 57
+    }
+  },
+  "wolves": [
+    {
+      "name": "GREYMAW",
+      "state": "CIRCLING",
+      "dist": 11
+    },
+    {
+      "name": "RUST",
+      "state": "PROWLING",
+      "dist": 12
+    },
+    {
+      "name": "SABLE",
+      "state": "LUNGING",
+      "dist": 9.5
+    },
+    {
+      "name": "FROST",
+      "state": "STALKING",
+      "dist": 14
+    },
+    {
+      "name": "BRISTLE",
+      "state": "BRISTLING",
+      "dist": 12
+    },
+    {
+      "name": "ASHEN",
+      "state": "HOWLING",
+      "dist": 16
+    },
+    {
+      "name": "KRAA",
+      "state": "CIRCLING",
+      "dist": 13
+    },
+    {
+      "name": "VIPER",
+      "state": "SLINKING",
+      "dist": 10
+    }
+  ],
+  "recipes": 44,
+  "daysDetail": [
+    {
+      "day": 1,
+      "wood": 1,
+      "stone": 10,
+      "berries": 5,
+      "herbs": 1,
+      "fish": 7,
+      "meat": 0,
+      "crafted": 1,
+      "repelled": 1,
+      "firelight": 12
+    },
+    {
+      "day": 2,
+      "wood": 24,
+      "stone": 11,
+      "berries": 0,
+      "herbs": 15,
+      "fish": 0,
+      "meat": 8,
+      "crafted": 1,
+      "repelled": 1,
+      "firelight": 9
+    },
+    {
+      "day": 3,
+      "wood": 7,
+      "stone": 3,
+      "berries": 19,
+      "herbs": 4,
+      "fish": 0,
+      "meat": 2,
+      "crafted": 1,
+      "repelled": 0,
+      "firelight": 12
+    },
+    {
+      "day": 4,
+      "wood": 7,
+      "stone": 9,
+      "berries": 4,
+      "herbs": 8,
+      "fish": 2,
+      "meat": 1,
+      "crafted": 2,
+      "repelled": 2,
+      "firelight": 9
+    },
+    {
+      "day": 5,
+      "wood": 19,
+      "stone": 18,
+      "berries": 15,
+      "herbs": 0,
+      "fish": 2,
+      "meat": 0,
+      "crafted": 0,
+      "repelled": 0,
+      "firelight": 6
+    },
+    {
+      "day": 6,
+      "wood": 56,
+      "stone": 7,
+      "berries": 6,
+      "herbs": 0,
+      "fish": 8,
+      "meat": 2,
+      "crafted": 5,
+      "repelled": 4,
+      "firelight": 9
+    },
+    {
+      "day": 7,
+      "wood": 4,
+      "stone": 16,
+      "berries": 14,
+      "herbs": 3,
+      "fish": 5,
+      "meat": 5,
+      "crafted": 4,
+      "repelled": 4,
+      "firelight": 9
+    }
+  ],
+  "log": [
+    "DAY 1: gathered 1 WOOD — chopped pine at the north stand",
+    "DAY 1: gathered 10 STONE",
+    "DAY 1: gathered 5 BERRIES",
+    "DAY 1: gathered 1 HERBS",
+    "DAY 1: caught 7 FISH at the lake",
+    "DAY 1: crafted 1 — FISHING ROD",
+    "NIGHT 1: firelight 12m — a lunge at the spike trap — the wolf yelped and fled",
+    "NIGHT 1: repelled 1 wolf at the ring",
+    "DAY 2: gathered 24 WOOD — picked herbs by the stone circle",
+    "DAY 2: gathered 11 STONE",
+    "DAY 2: gathered 15 HERBS",
+    "DAY 2: took 8 MEAT from the snares",
+    "DAY 2: crafted 1 — STORM LANTERN",
+    "NIGHT 2: firelight 9m — a wolf tested the ring and was driven back",
+    "NIGHT 2: repelled 1 wolf at the ring",
+    "DAY 3: gathered 7 WOOD — repaired the palisade stakes",
+    "DAY 3: gathered 3 STONE",
+    "DAY 3: gathered 19 BERRIES",
+    "DAY 3: gathered 4 HERBS",
+    "DAY 3: took 2 MEAT from the snares",
+    "DAY 3: crafted 1 — RING LANTERN",
+    "NIGHT 3: firelight 12m — the fire sank to 6m; Ash fed it and it flared back — and a fox took 2 logs from the stores",
+    "DAY 4: gathered 7 WOOD — repaired the palisade stakes",
+    "DAY 4: gathered 9 STONE",
+    "DAY 4: gathered 4 BERRIES",
+    "DAY 4: gathered 8 HERBS",
+    "DAY 4: caught 2 FISH at the lake",
+    "DAY 4: took 1 MEAT from the snares",
+    "DAY 4: crafted 2 — ROAST MEAT, PINE BREAD",
+    "NIGHT 4: firelight 9m — GREYMAW circled the fire, just out of spear range",
+    "NIGHT 4: repelled 2 wolfes at the ring",
+    "DAY 5: gathered 19 WOOD — chopped pine at the north stand",
+    "DAY 5: gathered 18 STONE",
+    "DAY 5: gathered 15 BERRIES",
+    "DAY 5: caught 2 FISH at the lake",
+    "NIGHT 5: firelight 6m — the pack howled from the treeline",
+    "DAY 6: gathered 56 WOOD — repaired the palisade stakes",
+    "DAY 6: gathered 7 STONE",
+    "DAY 6: gathered 6 BERRIES",
+    "DAY 6: caught 8 FISH at the lake",
+    "DAY 6: took 2 MEAT from the snares",
+    "DAY 6: crafted 5 — SNARE WIRE, WATERSKIN, HERBAL POULTICE",
+    "NIGHT 6: firelight 9m — the pack howled from the treeline",
+    "NIGHT 6: repelled 4 wolfes at the ring",
+    "DAY 7: gathered 4 WOOD — chopped pine at the north stand",
+    "DAY 7: gathered 16 STONE",
+    "DAY 7: gathered 14 BERRIES",
+    "DAY 7: gathered 3 HERBS",
+    "DAY 7: caught 5 FISH at the lake",
+    "DAY 7: took 5 MEAT from the snares",
+    "DAY 7: crafted 4 — WOOD AXE, BEDROLL, ROAST MEAT",
+    "NIGHT 7: firelight 9m — a wolf tested the ring and was driven back",
+    "NIGHT 7: repelled 4 wolfes at the ring",
+    "NIGHT 7 20:00: RING 9m — WOLVES AT 11m — DAWN IN 1:58",
+    "NIGHT 7 20:00: SABLE LUNGES! Spear hit −12. The ring holds at 7m.",
+    "NIGHT 7 04:02: THE RING STOOD AT 7m, GREYMAW AT 9m, DAWN IN 1:58.",
+    "DAY 8 06:00: DAWN. The pack retreats to the treeline. RING 5m. BEACON LIT. NIGHTS SURVIVED 7."
+  ]
+}
